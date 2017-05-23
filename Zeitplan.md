@@ -1,3 +1,6 @@
+## 23.05.2017
+* Weiterarbeit an der Praktikumsaufgabe
+
 ## 17.05.2017
 * Besprechung vom Code
 
