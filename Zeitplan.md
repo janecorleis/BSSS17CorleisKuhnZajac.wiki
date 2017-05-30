@@ -1,4 +1,9 @@
-## 23.05.2017
+## 30.05.2017
+* Termin mit Alex - Besprechung eines Fehlers 
+* Implementierung von fork()
+* Implementierung von shm begonnen
+
+## 23. - 28.05.2017
 * Weiterarbeit an der Praktikumsaufgabe
 
 ## 17.05.2017
